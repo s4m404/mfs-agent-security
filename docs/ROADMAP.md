@@ -240,29 +240,30 @@ G. [x] **Pin versions:** the Kaggle notebook pins vLLM (0.32.0) and saves
 
 ## Paper
 
-**Target: STALA 2027** (Security Testing and Assurance for LLMs and Agents,
-at NDSS; [site](https://stala-workshop.github.io/)). Full paper, 8 pages
-without references, archival (NDSS 2027 co-located workshop proceedings).
-Deadline 11 December 2026 (23:59 AoE); notification 1 February 2027;
-camera-ready 19 February 2027; workshop 22 March 2027 in Seoul, in person.
-About 7 to 9 papers in one day. Rules (checked 26 November 2026): NDSS 2027
-template (US letter, two columns); full papers up to 8 pages excluding
-references and appendices, and an optional "Ethics Considerations" section
-before the references that does not count; double-blind review, so the
-paper links an anonymised copy of the repository and the Zenodo release
-waits for the camera-ready version; generative-AI use must be disclosed
-(NDSS 2027 policy); submission through HotCRP. At least one author must
-present in person.
+**Target: SAFE-ML 2027** (3rd International Workshop on Secure,
+Accountable, and Verifiable Machine Learning, at ICST 2027;
+[call](https://conf.researchr.org/home/icst-2027/safe-ml-2027)). Chosen on
+24 December 2026, after the STALA 2027 deadline (11 December) passed with no
+submission. Rules (checked 16 December 2026): full papers up to 8 pages
+excluding references (appendices count), IEEE conference template, archival
+(IEEE Digital Library), no simultaneous submission to another journal or
+conference, submission through EasyChair (ICST 2027, SAFE-ML track).
+Deadline 4 February 2027 (AoE); notification 4 March 2027; camera-ready 18
+March 2027; workshop at ICST 2027 in San Sebastian, Spain, 17 to 21 May 2027
+(physical event). The call names prompt injection and tool misuse in LLM
+agents, secure-by-design agent architectures, security-utility trade-offs of
+agent defences, and testing and benchmarking of agent security. It does not
+say whether review is anonymous: check on EasyChair or with the chairs.
 
-The call asks for general testing insight, not just a new attack, and
-welcomes negative results "when they show that an intuitive testing metric,
-benchmark or assurance interpretation is misleading".
-
-| Fallback | Fit | Deadline |
+| Other venues checked (16 December 2026) | Fit | Deadline |
 |---|---|---|
-| ICLR 2027 workshops ([call](https://iclr.cc/Conferences/2027/CallForWorkshops)), if an agent-security workshop is accepted (list due 29 Nov 2026) | Good | about 1 Feb 2027 |
-| ACL 2027 workshops ([call](https://www.aclweb.org/portal/content/joint-call-workshops-proposals-2027)), e.g. low-resource or multilingual | Good for the language angle | about 5 Feb 2027 |
-| EACL 2027 workshops, if one on low-resource or multilingual safety is announced | Possible | about 15 Dec 2026 |
+| Fourth Workshop on Agents in the Wild, ICLR 2027 ([page](https://agentwild-workshop.github.io/iclr2027/)) | Agent security in scope; non-archival, ICLR template, 9 pages, double-blind | 1 Feb 2027 |
+| LoResLM, EACL 2027 ([call](https://loreslm.github.io/cfp)) | Lists LLM safety for low-resource languages; archival, 8 pages | 7 Jan 2027 |
+| STALA 2027, NDSS ([site](https://stala-workshop.github.io/)) | Missed (11 Dec 2026) | passed |
+
+Agents in the Wild is non-archival and accepts work under review elsewhere;
+submitting there as well needs the SAFE-ML chairs' agreement first (SAFE-ML
+asks for no simultaneous submission to a journal or conference).
 
 **Framing** (every point backed by the README numbers):
 
@@ -308,15 +309,20 @@ APort Vault and the Open Agent Passport
 (`docs/paper/draft_sections_1_8_9.md`), 2 to 4
 (`docs/paper/draft_sections_2_4.md`), 5 (`docs/paper/draft_section_5.md`)
 and 7 (`docs/paper/related_work.md`), with references in
-`docs/paper/references.bib`. The submission version is in LaTeX on the NDSS
-2027 template (`docs/paper/latex/main.tex`, 26 November 2026): the drafts
-condensed so the main body ends on page 7, with the adaptive table, the
-extra runs (GPT-OSS-20B, medium effort, Qwen3) and reproducibility in
-appendices, and "Ethics Considerations" and "Use of Generative AI"
-sections. Left before submitting by 11 December 2026: the anonymised
-repository link, the tool versions in the generative-AI statement, and a
-full read. Release the dataset at camera-ready (review is double-blind). If not accepted, revise with the reviews and submit to an ICLR or
-ACL 2027 workshop in early February.
+`docs/paper/references.bib`. The submission version is in LaTeX
+(`docs/paper/latex/main.tex`, first written for STALA on 26 November 2026,
+moved to the IEEE conference template for SAFE-ML on 24 December): the
+drafts condensed, with the adaptive table, the extra runs (GPT-OSS-20B,
+medium effort, Qwen3) and reproducibility as short appendices before the
+references, then "Ethics Considerations" and an Acknowledgment with the
+generative-AI disclosure (IEEE asks for it there). Everything before the
+references ends on page 8. Before 4 February 2027: finish the open checks
+(item 1 review marks, item E hand-check, the question sample) and update
+the paper's wording to match; confirm whether review is anonymous and set
+the author block and repository link to match (anonymised copy, or the real
+repository); complete the generative-AI statement; a full read. Release the
+dataset with the submission if review is not anonymous, otherwise at
+camera-ready.
 
 ## After the submission
 
