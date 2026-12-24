@@ -1,18 +1,19 @@
-# STALA 2027 paper: LaTeX source
+# Paper: LaTeX source
 
-`main.tex` is the submission version of the paper (double-blind), on the
-NDSS 2027 template: `IEEEtran.cls` is the class file from the NDSS 2027
-templates page, and the first-page notice follows its
-`bare_conf_NDSS2027.tex` with the workshop's name (the ISBN and DOI are
-placeholders until the workshop publishes its own template). Build with
+`main.tex` is the submission version of the paper, now for **SAFE-ML 2027**
+(workshop at ICST 2027, deadline 4 February 2027). It was first written for
+STALA 2027 on the NDSS template; on 24 December 2026 it moved to the plain
+IEEE conference template (`IEEEtran.cls` v1.8b, the same class NDSS
+distributes), without the NDSS first-page notice. Build with
 `latexmk -pdf main.tex` (needs TeX Live with `texlive-publishers` for
 `IEEEtran.bst`); figures come from `../figures/` and references from
 `../references.bib`. `main.pdf` is the last build.
 
-STALA limits: full papers up to 8 pages, excluding references and
-appendices; the "Ethics Considerations" section before the references does
-not count either (NDSS 2027 call for papers). The main body currently ends
-on page 7.
+SAFE-ML limits: full papers up to 8 pages excluding references; appendices
+count. The three appendices therefore come before the references, followed
+by "Ethics Considerations" and the Acknowledgment (with the generative-AI
+disclosure, where IEEE asks for it). Everything before the references
+currently ends on page 8.
 
 ## Where the numbers come from
 
@@ -34,8 +35,9 @@ every number:
 
 ## Before submitting
 
-- Create the anonymised copy of the repository and put its link in
-  `\repourl` (now a placeholder).
-- Complete the "Use of Generative AI" statement (tool versions) and check
-  that it describes how the paper was written.
-- Check the STALA submission site for any template or ISBN change.
+- Confirm whether SAFE-ML review is anonymous. If yes, create the
+  anonymised copy of the repository and put its link in `\repourl`; if
+  not, put in the author block and the real repository link.
+- Complete the generative-AI disclosure in the Acknowledgment (tool
+  versions) and check that it describes how the paper was written.
+- Keep everything before the references within 8 pages.

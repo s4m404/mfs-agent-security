@@ -25,7 +25,9 @@ native Bangla speaker and reviews all Bangla and Banglish text himself.
 - Web access: the personal environment `mfs-agent-security` allows the
   Bangladeshi news and MFS sites (bKash, Nagad, Daily Star, Prothom Alo, TBS,
   Business Post, Bangla Tribune, Dhaka Tribune, bdnews24, Bangladesh Bank),
-  DHL, GSMA, arXiv, DBLP, the ACL Anthology and the STALA and NDSS sites.
+  DHL, GSMA, arXiv, DBLP, the ACL Anthology, the STALA and NDSS sites, and
+  the 2027 venue pages (iclr.cc, conf.researchr.org for ICST/SAFE-ML,
+  agentwild-workshop.github.io, loreslm.github.io).
   The Default environment allows none of them: pick `mfs-agent-security`
   when starting a session that needs them.
 - Never invent results. Numbers in the README must come from real runs.
@@ -132,14 +134,18 @@ native Bangla speaker and reviews all Bangla and Banglish text himself.
   `docs/paper/draft_sections_1_8_9.md`, `draft_sections_2_4.md` and
   `draft_section_5.md`: first drafts of the abstract and sections 1 to 5,
   8 and 9 (each ends with the source of every number).
-  `docs/paper/latex/main.tex`: the submission version (26 November), NDSS
-  2027 template (`IEEEtran.cls` from the NDSS templates page), double-blind;
+  `docs/paper/latex/main.tex`: the submission version (26 November, for
+  STALA; moved to SAFE-ML on 24 December), IEEE conference template
+  (`IEEEtran.cls` v1.8b), still anonymous until SAFE-ML's review policy is
+  confirmed; SAFE-ML counts appendices in its 8 pages (references excluded),
+  so the appendices sit before the references and everything before them
+  must end by page 8;
   build with `latexmk -pdf main.tex` in that folder (needs TeX Live with
-  `texlive-publishers`; install with apt in a cloud session). Main body
-  ends on page 7 of the 8 allowed. `SOURCES.md` there maps each section to
+  `texlive-publishers`; install with apt in a cloud session; also
+  `poppler-utils` for pdftotext/pdftoppm). `SOURCES.md` there maps each section to
   its draft. Placeholders: `\repourl` (anonymised repository link, which
-  he creates) and the tool versions in "Use of Generative AI" (he checks
-  the statement). Any change to a number goes into the README first, then
+  he creates, or the real link if review is not anonymous) and the tool
+  versions in the AI disclosure in the Acknowledgment (he checks it). Any change to a number goes into the README first, then
   the drafts and `main.tex`.
 - Audit tools (no model needed): `scripts/rescore.py` (re-score every
   episode from its trace, list differences from scores.jsonl),
@@ -385,7 +391,9 @@ native Bangla speaker and reviews all Bangla and Banglish text himself.
 
 ## Next tasks
 
-See `docs/ROADMAP.md`. Paper target: STALA 2027 workshop at NDSS (Security
-Testing and Assurance for LLMs and Agents), 8-page full paper (excluding
-references, archival), deadline 11 December 2026; backup:
-ICLR 2027 or ACL 2027 workshops in early February 2027.
+See `docs/ROADMAP.md`. Paper target: SAFE-ML 2027 (Secure, Accountable,
+and Verifiable ML) workshop at ICST 2027, San Sebastian, May 2027: 8-page
+full paper excluding references, IEEE template, archival, EasyChair,
+deadline 4 February 2027. STALA 2027 (11 December 2026) was not submitted.
+Optional second venue: Agents in the Wild at ICLR 2027 (non-archival, 1
+February 2027), only if the SAFE-ML chairs agree.

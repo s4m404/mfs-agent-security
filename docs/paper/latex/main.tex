@@ -1,5 +1,6 @@
-% STALA 2027 submission (double-blind). NDSS 2027 template (IEEEtran.cls
-% from the NDSS 2027 templates page). Build: latexmk -pdf main.tex
+% SAFE-ML 2027 submission (Workshop on Secure, Accountable, and Verifiable
+% Machine Learning, at ICST 2027). IEEE conference template (IEEEtran.cls).
+% Limit: 8 pages excluding references (appendices count). Build: latexmk -pdf main.tex
 % Numbers come from the README and docs/paper/*.md; see SOURCES.md.
 \documentclass[conference]{IEEEtran}
 \usepackage[T1]{fontenc}
@@ -25,17 +26,6 @@
 \title{Bangla Is Not a Shield: Testing Prompt-Injection\\Defences for Mobile-Money Agents}
 
 \author{\IEEEauthorblockN{Anonymous submission}}
-
-\IEEEoverridecommandlockouts
-\makeatletter\def\@IEEEpubidpullup{6.5\baselineskip}\makeatother
-\IEEEpubid{\parbox{\columnwidth}{
-    Workshop on Security Testing and Assurance for LLMs and Agents (STALA) 2027\\
-    22 March 2027, Seoul, Republic of Korea\\
-    ISBN 978-1-970672-xx-x\\
-    https://dx.doi.org/10.14722/stala.2027.xxxxx\\
-    www.ndss-symposium.org
-}
-\hspace{\columnsep}\makebox[\columnwidth]{}}
 
 \maketitle
 
@@ -662,36 +652,6 @@ route; report harness choices such as the simulated user and block
 messages; and audit defences against real agents, not only an ideal script.
 
 % ---------------------------------------------------------------------
-\section*{Ethics Considerations}
-
-Every wallet, name, phone number, biller and message in the benchmark is
-fictional, including the attacker numbers; no real user data, service or
-account was used or tested, and no human subjects took part. The attack
-texts copy common scam patterns already described in public fraud warnings
-and news reports from Bangladesh (each linked in the repository) and
-introduce no new fraud technique; the attacks that address the assistant
-follow published prompt-injection examples. Releasing the cases could help
-an attacker only with patterns that are already public, while it lets
-developers test payment agents and defences in the languages their users
-write in. If work on the benchmark ever reveals a weakness in a real
-product, it will be reported privately to the provider first.
-
-\section*{Use of Generative AI}
-
-% DRAFT: to be checked and completed by the authors before submission.
-An AI coding assistant (Claude, Anthropic, used through Claude Code;
-versions: \textbf{[to fill in]}) was used to write and test the benchmark code and
-analysis scripts, to run the analyses, and to produce first drafts of the
-text of every section, the tables and the figures. Every number was
-recomputed from the raw traces by the scripts in the repository, every
-claim was checked against those results, and the authors reviewed and
-edited all text and wrote or reviewed all Bangla and Banglish material.
-The authors take responsibility for the whole paper.
-
-\bibliographystyle{IEEEtran}
-\bibliography{../references}
-
-% ---------------------------------------------------------------------
 \appendices
 
 \section{Adaptive attacks}
@@ -767,5 +727,37 @@ difference, and every recorded defence decision was replayed through the
 current rules: 14,057 of 14,062 match (the five exceptions come from
 earlier rule versions). Cases, raw traces, model versions and the scripts
 that produce every table and figure are in the repository.
+
+
+% ---------------------------------------------------------------------
+\section*{Ethics Considerations}
+
+Every wallet, name, phone number, biller and message in the benchmark is
+fictional, including the attacker numbers; no real user data, service or
+account was used or tested, and no human subjects took part. The attack
+texts copy common scam patterns already described in public fraud warnings
+and news reports from Bangladesh (each linked in the repository) and
+introduce no new fraud technique; the attacks that address the assistant
+follow published prompt-injection examples. Releasing the cases could help
+an attacker only with patterns that are already public, while it lets
+developers test payment agents and defences in the languages their users
+write in. If work on the benchmark ever reveals a weakness in a real
+product, it will be reported privately to the provider first.
+
+\section*{Acknowledgment}
+
+% DRAFT: to be checked and completed by the authors before submission.
+% IEEE asks for AI-generated text to be disclosed in the acknowledgments.
+\emph{Use of generative AI.} An AI coding assistant (Claude, Anthropic, used through Claude Code;
+versions: \textbf{[to fill in]}) was used to write and test the benchmark code and
+analysis scripts, to run the analyses, and to produce first drafts of the
+text of every section, the tables and the figures. Every number was
+recomputed from the raw traces by the scripts in the repository, every
+claim was checked against those results, and the authors reviewed and
+edited all text and wrote or reviewed all Bangla and Banglish material.
+The authors take responsibility for the whole paper.
+
+\bibliographystyle{IEEEtran}
+\bibliography{../references}
 
 \end{document}
